@@ -3,3 +3,5 @@ langchain-groq
 langgraph
 python-dotenv
 streamlit
+langchain-huggingface 
+sentence-transformers
